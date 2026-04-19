@@ -1,6 +1,8 @@
 # kmeans
 
 ```
+X = Toggle HUD (HUD must be disabled to enable mouse controls)
+
 LMB = add point
 RMB = add core
 Q = remove all points
