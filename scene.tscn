@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://ufhxma8k8u5m"]
+
+[ext_resource type="Script" uid="uid://7fxam228drf5" path="res://scene.gd" id="1_ulcgi"]
+[ext_resource type="Theme" uid="uid://ddt5b14t234rr" path="res://new_theme.tres" id="2_nxogm"]
+
+[node name="scene" type="Node2D" unique_id=321405021]
+script = ExtResource("1_ulcgi")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=573451313]
+offset_right = 1176.0
+offset_bottom = 696.0
+color = Color(0, 0, 0, 1)
+
+[node name="HUD" type="Control" parent="." unique_id=1842278409]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="HUD" unique_id=939340457]
+layout_mode = 0
+offset_right = 424.0
+offset_bottom = 192.0
+color = Color(0.096204735, 0.09620475, 0.096204735, 1)
+
+[node name="X" type="TextEdit" parent="HUD" unique_id=201136582]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 40.0
+theme = ExtResource("2_nxogm")
+placeholder_text = "X"
+
+[node name="Y" type="TextEdit" parent="HUD" unique_id=1004963982]
+layout_mode = 0
+offset_top = 48.0
+offset_right = 128.0
+offset_bottom = 88.0
+theme = ExtResource("2_nxogm")
+placeholder_text = "Y"
+
+[node name="POINT" type="Button" parent="HUD" unique_id=1693892149]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 272.0
+offset_bottom = 40.0
+theme = ExtResource("2_nxogm")
+text = "ADD POINT"
+
+[node name="CORE" type="Button" parent="HUD" unique_id=1849590314]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 48.0
+offset_right = 272.0
+offset_bottom = 88.0
+theme = ExtResource("2_nxogm")
+text = "ADD CORE"
+
+[node name="CLEARPTS" type="Button" parent="HUD" unique_id=259361919]
+layout_mode = 0
+offset_top = 96.0
+offset_right = 128.0
+offset_bottom = 136.0
+theme = ExtResource("2_nxogm")
+text = "CLEAR PTS"
+
+[node name="CLEARCORES" type="Button" parent="HUD" unique_id=1591279389]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 96.0
+offset_right = 272.0
+offset_bottom = 136.0
+theme = ExtResource("2_nxogm")
+text = "CLEAR CORES"
+
+[node name="ITERATE" type="Button" parent="HUD" unique_id=855180849]
+layout_mode = 0
+offset_left = 288.0
+offset_right = 416.0
+offset_bottom = 40.0
+theme = ExtResource("2_nxogm")
+text = "FULL ITER
+"
+
+[node name="REASSIGN" type="Button" parent="HUD" unique_id=1908498477]
+layout_mode = 0
+offset_left = 288.0
+offset_top = 48.0
+offset_right = 416.0
+offset_bottom = 88.0
+theme = ExtResource("2_nxogm")
+text = "ASSIGN PTS"
+
+[node name="MOVE" type="Button" parent="HUD" unique_id=1290743400]
+layout_mode = 0
+offset_left = 288.0
+offset_top = 96.0
+offset_right = 416.0
+offset_bottom = 136.0
+theme = ExtResource("2_nxogm")
+text = "MOVE MEANS"
+
+[node name="LABEL" type="Label" parent="HUD" unique_id=1520607291]
+layout_mode = 0
+offset_top = 144.0
+offset_right = 416.0
+offset_bottom = 184.0
+theme = ExtResource("2_nxogm")
+theme_override_font_sizes/font_size = 32
+text = "0.0"
+
+[node name="POINTS" type="Node2D" parent="." unique_id=369089485]
+
+[node name="CORES" type="Node2D" parent="." unique_id=303188732]
+
+[connection signal="button_down" from="HUD/POINT" to="." method="_on_point_button_down"]
+[connection signal="button_down" from="HUD/CORE" to="." method="_on_core_button_down"]
+[connection signal="button_down" from="HUD/CLEARPTS" to="." method="_on_clearpts_button_down"]
+[connection signal="button_down" from="HUD/CLEARCORES" to="." method="_on_clearcores_button_down"]
+[connection signal="button_down" from="HUD/ITERATE" to="." method="_on_iterate_button_down"]
+[connection signal="button_down" from="HUD/REASSIGN" to="." method="_on_reassign_button_down"]
+[connection signal="button_down" from="HUD/MOVE" to="." method="_on_move_button_down"]

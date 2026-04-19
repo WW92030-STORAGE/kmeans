@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c26u33pj1s7yd"]
+
+[sub_resource type="Gradient" id="Gradient_ntw45"]
+resource_local_to_scene = true
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7fkqo"]
+resource_local_to_scene = true
+gradient = SubResource("Gradient_ntw45")
+
+[node name="Point" type="Sprite2D" unique_id=1899345229 groups=["point"]]
+scale = Vector2(0.125, 0.125)
+texture = SubResource("GradientTexture2D_7fkqo")
+metadata/core_index = -1

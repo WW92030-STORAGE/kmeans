@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://ddt5b14t234rr"]
+
+[sub_resource type="SystemFont" id="SystemFont_ulcgi"]
+font_names = PackedStringArray("Monospace")
+
+[resource]
+default_font = SubResource("SystemFont_ulcgi")
